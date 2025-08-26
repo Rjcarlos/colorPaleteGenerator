@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+<body>
+    
+    <header>
+        <input type="color" id="color-input" value="#cb0101">
+        <select name="scheme-input" id="scheme-input">
+            <option value="monochrome" selected>Monochrome</option>
+            <option value="monochrome-dark">Monochrome-dark</option>
+            <option value="monochrome-light">Monochrome-light</option>
+            <option value="analogic">Analogic</option>
+            <option value="complement">Complement</option>
+            <option value="analogic-compliment">Analogic-compliment</option>
+            <option value="triad">Triad</option>
+        </select>
+        <button id="get-color-scheme-btn">Get color scheme</button>
+    </header>  
+
+    <main id="color-container">
+        <h3>Get rgb values by clicking on color</h3>
+        <div id="render-color" class="render-color">
+            <div class="color-1" id="color-1" data-color="rgb(226, 183, 43)">Goldenrod</div>
+            <p class="color-1-code" id="color-1-code">rgb(226, 183, 43)</p>
+            
+            <div class="color-2" id="color-2" data-color="rgb(226, 43, 165)">Deep Magenta</div>
+            <p class="color-2-code" id="color-2-code">rgb(226, 43, 165)</p>
+
+            <div class="color-3" id="color-3" data-color="rgb(43, 226, 73)">Bright Green</div>
+            <p class="color-3-code" id="color-3-code">rgb(43, 226, 73)</p>
+
+            <div class="color-4" id="color-4" data-color="rgb(70, 43, 226)">Dark Blue-Violet</div>
+            <p class="color-4-code" id="color-4-code">rgb(70, 43, 226)</p>
+
+            <div class="color-5" id="color-5" data-color="rgb(138, 43, 226)">Blue-Violet</div>
+            <p class="color-5-code" id="color-5-code">rgb(138, 43, 226)</p>
+        </div>
+    </main>
+
+    <script src="script.js" type="module"></script>
+</body>
+</html>

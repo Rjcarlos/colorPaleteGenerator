@@ -1,0 +1,116 @@
+header{
+    display: flex;
+    align-items: center;
+    justify-content: center;    
+    background-color: white; 
+    grid-area: head;
+    margin-bottom: 1em;
+}
+input{
+    margin: 1em;
+    width: 61px;
+    height: 42px;
+    background-color: white;
+    border: 1px solid rgb(211, 209, 209);
+}
+select{
+    margin-right: 1em;
+    width: 312px;
+    height: 42px;
+    border-radius: 6px;
+    font-size: 1rem;
+    background-color: white;
+    border: 1px solid rgb(211, 209, 209);
+}
+button{
+    width: 123px;
+    height: 42px;
+    border-radius: 4px;
+    background-color: white;
+    border: 1px solid rgb(211, 209, 209);
+}
+
+h3{
+    text-align: center;
+}
+
+/*Render-color Grid style*/
+.color-container{
+    margin: 0;
+}
+.render-color{
+    margin: 0;
+    display: grid;
+    grid-template: repeat(12, 1fr) / repeat(5, 1fr);
+    grid-template-areas: 
+    "firs seco thir four fift"
+    "firs seco thir four fift"
+    "firs seco thir four fift"
+    "firs seco thir four fift"
+    "firs seco thir four fift"
+    "firs seco thir four fift"
+    "firs seco thir four fift"
+    "firs seco thir four fift"
+    "firs seco thir four fift"
+    "firs seco thir four fift"
+    "firs seco thir four fift"
+    "firC secC thiC fouC fifC"
+    ;
+
+}  
+.color-1-code,.color-2-code,.color-3-code,.color-4-code,.color-5-code{
+    text-align: center;
+    border: 1px solid black;
+    margin-top: 0;
+    padding: .66em;
+}
+.color-1,.color-2,.color-3,.color-4,.color-5{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    color: white;
+    text-shadow: 2px 2px black;
+}
+.color-1{
+    grid-area: firs;
+    background-color: rgb(226, 183, 43);
+}
+.color-1-code{
+    grid-area: firC;
+}
+.color-2{
+    grid-area: seco;
+    background-color: rgb(226, 43, 165);
+
+}
+.color-2-code{
+    grid-area: secC;
+}
+.color-3{
+    grid-area: thir;
+    background-color: rgb(43, 226, 73);
+}
+.color-3-code{
+    grid-area: thiC;
+}
+.color-4{
+    grid-area: four;
+background-color: rgb(70, 43, 226);
+}
+.color-4-code{
+    grid-area: fouC;
+}
+.color-5{
+    grid-area: fift;
+    background-color: rgb(138, 43, 226);
+}
+.color-5-code{
+    grid-area: fifC;
+
+}
+
+
+
+
+
